@@ -1,0 +1,5 @@
+print("Welcome to the Full Name Generator.")
+Fname = input("What's the First Name:\n")
+Mname = input("What's the Middle Name:\n")
+Lname = input("What's the Last Name:\n")
+print("Your Full name : " + Fname + " " + Mname + " " +Lname)
