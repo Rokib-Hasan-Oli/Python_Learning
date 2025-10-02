@@ -24,30 +24,28 @@ add_pepperoni = input() # Do you want pepperoni? Y or N
 extra_cheese = input() # Do you want extra cheese? Y or N
 # 🚨 Don't change the code above 👆
 # Write your code below this line 👇
-Bill= 0
-Order = str(input())
-# Based on a user's order, work out their final bill.
-if Order=="S":
-  Bill +=15
-  # Add pepperoni for small pizza (Y or N):
-  Order = str(input())
-  if Order=="Y":
-    Bill +=2
-elif Order=="M":
-  Bill +=20
-  # Add pepperoni for small pizza (Y or N):
-  Order = str(input())
-  if Order=="Y":
-    Bill +=3
-else: 
-  Bill +=25
-  # Add pepperoni for small pizza (Y or N):
-  Order = str(input())
-  if Order=="Y":
-    Bill +=3
-# Add extra cheese for any size pizza (Y or N):
-Order = str(input())
-if Order=="Y":
-  Bill +=1
-print("Thank you for choosing Python Pizza Deliveries!")
-print(f"Your final bill is: ${Bill}.")
+
+# Initialize bill
+bill = 0
+
+# Pizza size prices
+if size == "S":
+    bill += 15
+elif size == "M":
+    bill += 20
+elif size == "L":
+    bill += 25
+
+# Pepperoni
+if add_pepperoni == "Y":
+    if size == "S":
+        bill += 2
+    else:
+        bill += 3
+
+# Extra cheese
+if extra_cheese == "Y":
+    bill += 1
+
+# Final bill
+print(f"Your final bill is: ${bill}.")
