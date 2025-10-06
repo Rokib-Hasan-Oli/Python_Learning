@@ -1,0 +1,3 @@
+Information:
+
+Python random Module : https://www.askpython.com/python-modules/python-random-module-generate-random-numbers-sequences
