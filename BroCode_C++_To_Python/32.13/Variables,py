@@ -1,3 +1,17 @@
 x=5
 
 print (f"Value of X is: {x}")
+
+y="15"
+z=int(y[1])
+
+sum= x+z
+print(f"The Sum is :{sum}")
+
+SingleChar = "B"
+power = True
+super= False
+
+print(f"Single Character is : {type(SingleChar)}")
+print(f"Power is : {type(power)}")
+print(f"Super is : {type(super)}")
