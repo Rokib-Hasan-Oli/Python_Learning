@@ -1,2 +1,2 @@
 https://www.w3resource.com/python-exercises/python-basic-exercises.php
-Problem : 2, 3, 6, 
+Problem : 2, 3, 6(Split, Tuple convert),  
