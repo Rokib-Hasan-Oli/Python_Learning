@@ -2,7 +2,7 @@
 #      Ex- “hello shery you are a valid voter”
 Name= (input("Enter Your Name : "))
 Age= int(input("Enter Your Age : "))
-if (Age>18):
+if (Age>=18):
     print(f"Hello {Name} you are a valid voter")
 else:
     print(f"Hello {Name} you are not a valid voter")
