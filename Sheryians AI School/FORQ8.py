@@ -1,0 +1,1 @@
+# Print all the factors of a number 

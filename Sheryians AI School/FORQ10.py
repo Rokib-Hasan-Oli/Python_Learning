@@ -1,0 +1,1 @@
+# Check wether the number is prime or not 

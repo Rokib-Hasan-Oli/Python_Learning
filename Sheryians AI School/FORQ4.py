@@ -1,0 +1,1 @@
+# Take a number as input and print its table 
