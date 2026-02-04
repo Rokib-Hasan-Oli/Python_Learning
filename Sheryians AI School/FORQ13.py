@@ -7,5 +7,16 @@
 # ->    Symbol = 4
 
 n = input("Enter a string: ")
-for i in (0,len(n)-1,1):
-    print(i)
+Chars = 0
+Digits = 0
+Symbol = 0
+for i in n:
+    if i.isdigit():
+        Digits+=1
+    elif i.isalpha():
+        Chars+=1
+    else:
+        Symbol+=1
+
+print(f"Total counts of chars, digits, and symbols\nChars = {Chars}\nDigits = {Digits}\nSymbol = {Symbol}")
+        

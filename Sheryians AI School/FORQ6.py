@@ -3,7 +3,7 @@
 n = int(input("Enter Factorial Number : "))
 
 if(n==0):
-    Fac=0
+    Fac=1
     print ("Factorial Value :",Fac)
 else:
     Fac=1
