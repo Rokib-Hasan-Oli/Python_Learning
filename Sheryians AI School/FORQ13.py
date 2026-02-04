@@ -5,3 +5,7 @@
 # ->    Chars = 8
 # ->    Digits = 3
 # ->    Symbol = 4
+
+n = input("Enter a string: ")
+for i in (0,len(n)-1,1):
+    print(i)
