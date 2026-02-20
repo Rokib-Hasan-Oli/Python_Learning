@@ -3,6 +3,7 @@ https://www.youtube.com/watch?v=_aWbUudZ5Yo
 Video Time 2:20:30  About "Range"
            2:48:00  About "Break and else"
            3:33:20  about Qustion 12,13
+           3:44:20  While loop Qustion 1
            4:12:30  About "Function argument and parameter"
            4:18:30  About "Def Function Default"              4:25:00
            
