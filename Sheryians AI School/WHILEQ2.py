@@ -1,4 +1,4 @@
-# Accept a number and print its reverse
+# Accept a number and print its reverse num to 0
  
 num= int(input("Enter a Number: "))
 
