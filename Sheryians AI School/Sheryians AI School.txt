@@ -9,5 +9,5 @@ Video Time 2:20:30  About "Range"
            4:36:10  About list -> we can save different data type and Function
            5:33:00  About set and hash value
            5:35:30  About set problem in For loop
-           5:56:00  About Dictionary                          5:58:00
+           5:56:00  About Dictionary                          6:00:00
            
