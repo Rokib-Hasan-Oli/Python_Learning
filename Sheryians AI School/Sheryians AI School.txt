@@ -2,11 +2,12 @@ https://www.youtube.com/watch?v=_aWbUudZ5Yo
 
 Video Time 2:20:30  About "Range"
            2:48:00  About "Break and else"
-           3:33:20  about Qustion 12,13
+           3:33:20  About Qustion 12,13
            3:44:20  While loop Qustion 1
            4:12:30  About "Function argument and parameter"
            4:18:30  About "Def Function Default"              4:25:00
            4:36:10  About list -> we can save different data type and Function
            5:33:00  About set and hash value
            5:35:30  About set problem in For loop
+           5:56:00  About Dictionary                          5:58:00
            
