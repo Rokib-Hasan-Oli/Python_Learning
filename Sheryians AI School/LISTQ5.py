@@ -5,10 +5,11 @@ List1 = [1,2,3,4,5,6,7,8,9,10]
 
 greatest =  0
 for i in range(len(List1)):
-    if List1[i] < greatest:
+    if List1[i] > greatest:
+        greatest = List1[i]
+        continue
+    else:
         print("List is not sorted")
         break
-    
-    greatest = List1[i]
-    
-print("List is sorted")
+else:
+    print("List is sorted")

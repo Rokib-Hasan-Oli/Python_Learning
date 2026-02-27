@@ -7,7 +7,7 @@ for i in range(len(List1)):
     if List1[i] > greatest:
         Sgreatest = greatest
         greatest = List1[i]
-    elif greatest > List1[i] and List1[i] > Sgreatest:
+    elif List1[i] > Sgreatest:
         Sgreatest = List1[i]
 
 print("The greatest element :" , greatest,"The second greatest element :", Sgreatest )
