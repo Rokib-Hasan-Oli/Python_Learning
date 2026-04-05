@@ -1,0 +1,21 @@
+print(-1795//10)
+print(-1685//10)
+print(-1699//10)
+print(-1895//10)
+
+print("--- Round ---")
+
+print(round(7.8529))
+print(round(8.8529))
+print(round(7.3529))
+print(round(8.3529))
+print(round(7.8529,1))
+print(round(7.8529,2))
+print(round(7.8529,3))
+print(round(7.8529,4))
+print(round(7.3529,2))
+print(round(7.3529,3))
+
+print("--- MAX And MIN ---")
+print(min(8.25,6.78,4.58,12.0))
+print(max(8.25,6.78,4.58,12.0))
