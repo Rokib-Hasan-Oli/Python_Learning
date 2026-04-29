@@ -332,6 +332,3 @@ Example output:
 
 ---
 
-
-
-[6] A. Paszke et al., "PyTorch: An imperative style, high-performance deep learning library," in *Advances in NeurIPS*, vol. 32, 2019.
