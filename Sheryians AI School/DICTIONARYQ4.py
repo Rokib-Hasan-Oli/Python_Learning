@@ -1,3 +1,5 @@
+# Write a Python program to combine two dictionary by adding 
+# values for common keys.
 from collections import Counter
 
 d1 = {'a': 100, 'b': 200, 'c': 300}
