@@ -8,6 +8,14 @@ def clear():
     else:
         subprocess.run('clear', shell=True)
 
+def Create_file():
+
+def Read_file():
+
+def Update_file():
+    
+def Delete_file():
+
 
 def main():
     while True:
@@ -22,13 +30,13 @@ def main():
             if option<=0 or option >5:
                 raise Exception("invalid not between 1 to 4")
             elif option == 1:
-
+                Create_file()
             elif option == 2:
-
+                Read_file()
             elif option == 3:
-
+                Update_file()
             elif option == 4:
-
+                Delete_file()
             elif option ==5:
                 break
         except Exception as e:
