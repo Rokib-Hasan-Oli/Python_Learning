@@ -1,0 +1,72 @@
+Semester Name,Semester Year,Course Code,Section,Faculty Code,Faculty Name,Course Credit,Course Title,Course Grade,Cr.Count,Cr.Passed
+Spring,2022,CSE115,8,HSM,Mr. Md. Shahriar Hussain,3,Programming Language I,B,3,3
+,,CSE115L,8,HSM,Mr. Md. Shahriar Hussain,1,Programming Language I Lab,A,1,1
+,,ENG102,25,FIT,Ms. Farhana Islam Tani,3,Introduction to Composition,B-,3,3
+,,MAT116,17,FUA,Dr. Khandker Fariduddin Ahmed,3,Pre-Calculus,B,3,3
+Semester Credit : 10.00,,,,,  TGPA : 3.01,,,,CGPA : 3.01,
+,,,,,,,,,,
+Summer,2022,ENG103,54,RKA,Ms. Rubaiyat Kabir,3,Intermediate Composition,F,0,0
+,,MAT125,22,KMRn,Dr. Md. Kamrujjaman,3,Introduction to Linear Algebra,B-,3,3
+,,PHI104,9,AJA,Dr. Ahmed Jamal Anwar,3,Introduction to Ethics,B-,3,3
+Semester Credit : 6.00,,,,,  TGPA : 2.70,,,,CGPA : 2.89,
+,,,,,,,,,,
+Fall,2022,CSE173,7,SfT,Dr. Saifuddin Md. Tareeq,3,Discrete Mathematics,B+,3,3
+,,ENV203,8,RMr,Dr. Md. Mizanur Rahman,3,Introduction to Geography,A-,3,3
+,,MAT120,15,SK,Dr. Shahansha Khan,3,Calculus and Analytic Geometry-I,B-,3,3
+Semester Credit : 9.00,,,,,  TGPA : 3.23,,,,CGPA : 3.02,
+,,,,,,,,,,
+Spring,2023,CHE101,14,SB,Dr. Sultana Bedoura,3,General Chemistry,C+,0,0
+,,CSE215,10,MAY,Dr. Mohammad Abu Yousuf,3,Programming Language II,B-,3,3
+,,CSE215L,10,MAY,Dr. Mohammad Abu Yousuf,1,Programming Language II Lab,B,1,1
+,,ENG103,13,NM,Dr. Nazia Manzoor,3,Intermediate Composition,B-,3,3
+,,MAT130,21,Bbn,Dr. Mohammad Babul Hasan,3,Calculus and Analytic Geometry-II,B-,3,3
+,,PHY107,5,ZBM,Dr. Zaid Bin Mahbub,3,General Physics-I,B+,3,3
+Semester Credit : 13.00,,,,,  TGPA : 2.86,,,,CGPA : 2.96,
+,,,,,,,,,,
+Summer,2023,BEN205,18,KSAD,Dr. Khandakar Shamim Ahmed,3,Bengali language and Literature,B+,3,3
+,,HIS102,18,Fkh,Dr. Md. Faruk Shah,3,Introduction to World Civilization,B-,3,3
+,,MAT250,14,MHK3,Dr. Muhammad Humayun Kabir,3,Calculus and Analytic Geometry IV,B+,3,3
+,,PHY107L,19,MABn,Dr. Mahabub Alam Bhuiyan,1,Physics I Lab,A-,1,1
+Semester Credit : 10.00,,,,,  TGPA : 3.16,,,,CGPA : 3.00,
+,,,,,,,,,,
+Intersession,2023,POL101,8,SHr1,Mr. Salman Haider,3,Political Science,C+,3,3
+Semester Credit : 3.00,,,,,  TGPA : 2.30,,,,CGPA : 2.96,
+,,,,,,,,,,
+Spring,2024,CHE101,1,MMR3,Dr. Mohammed Mahbudur Rahman,3,General Chemistry,A-,3,3
+,,CSE225,14,HMI,Dr. Hasan Mahmood Aminul Islam,3,Data Structure & Algorithm,C-,3,3
+,,EEE141,17,MHo1,Dr. Mainul Hossin,3,Electrical Circuits,B+,3,3
+,,EEE141L,17,MHo1,Dr. Mainul Hossin,1,Electrical Circuits Lab,A,1,1
+,,MAT350,10,HAr,Dr. Hasina Akter,3,Engineering Mathematics,C-,3,3
+,,PHY108,20,GMBn,Dr. Golam Mohammed Bhuiyan,3,General Physics-II,D+,0,0
+Semester Credit : 13.00,,,,,  TGPA : 2.71,,,,CGPA : 2.91,
+,,,,,,,,,,
+Summer,2024,BIO103,34,SMd1,Shaikh Meshbahuddin Ahmad,3,Biology I,C+,3,3
+,,CSE231,8,SMMA,Dr. S M Mahfuz Alam,3,Digital Logic,B,3,3
+,,EEE111,13,MHo1,Dr. Mainul Hossin,3,Analog Electronics,C,0,0
+,,EEE111L,13,MHo1,Dr. Mainul Hossin,1,Analog Electronics Lab,B+,1,1
+,,MAT361,6,AdS1,Dr. Md. Abdus Salam Akanda,3,Probability and Statistics,B,3,3
+Semester Credit : 10.00,,,,,  TGPA : 2.82,,,,CGPA : 2.90,
+,,,,,,,,,,
+Spring,2025,CSE311,3,IAH,Md. Ishan Arefin Hossain,3,Database Management System,B+,3,3
+,,CSE332,9,MUU,Dr. Muhammad Shahin Uddin,3,Computer Organization and Architecture,A-,3,3
+,,PHY108,11,RUH,Dr. Rubaiyet Iftekharul Haque,3,General Physics-II,B+,3,3
+,,PHY108L,3,AUZ,Dr. Muhammad Asad-Uz- Zaman,1,General Physics-II Lab,B+,1,1
+Semester Credit : 10.00,,,,,  TGPA : 3.42,,,,CGPA : 2.96,
+,,,,,,,,,,
+Summer,2025,CHE101L,52,SFRH,Dr. Md Saifur Rahman,1,General Chemistry Lab,A-,1,1
+,,CSE299,4,MSRB,Dr. Mohammad Shifat-E- Rabbi,1,Junior Design,A,1,1
+,,CSE331,8,RQN,Mr. Md. Raqibur Rahman,3,Microprocessor Interfacing & Embedded System,A,3,3
+,,CSE373,2,ARa2,Dr. Ahsanur Rahman,3,Design and Analysis of Algorithms,B+,3,3
+Semester Credit : 8.00,,,,,  TGPA : 3.70,,,,CGPA : 3.02,
+,,,,,,,,,,
+Fall,2025,CSE323,7,RSY,Ms. Reeshoon Sayera,3,Operating Systems Design,A,3,3
+,,CSE327,6,IqN,Mr. AKM Iqtidar Newaz,3,Software Engineering,A-,3,3
+,,ECO101,35,ABA,Ms. Azreen Benazir Abdullah Ahmed,3,Introduction to Microeconomics,B+,3,3
+,,EEE154,3,MFY,Mr. Mohammad Shafayet Hossain,1,Engineering Drawing,A,1,1
+Semester Credit : 10.00,,,,,  TGPA : 3.70,,,,CGPA : 3.09,
+,,,,,,,,,,
+Spring,2026,CSE101,8,MMA1,Dr. Md. Musfique Anwar,3,Introduction to Python Programming,A,3,3
+,,CSE425,8,FSI,Dr. Fazlul Hasan Siddiqui,3,Concepts of Programming Language,A,3,3
+,,CSE445,6,MSRb,Dr. Mohammad Shifat-E- Rabbi,3,Machine Learning,A-,3,3
+,,EEE111,19,HAI,Dr. Hafiz Imtiaz,3,Analog Electronics,B-,3,3
+Semester Credit : 12.00,,,,,  TGPA : 3.60,,,,CGPA : 3.14,
