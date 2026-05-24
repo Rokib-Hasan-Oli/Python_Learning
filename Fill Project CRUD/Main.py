@@ -24,7 +24,7 @@ def main():
         print("2 : Read file")
         print("3 : Update file")
         print("4 : Delete a file")
-        print("5: Exit")
+        print("5 : Exit")
         try:
             option = int (input("Enter Your Choice: "))
             if option<=0 or option >5:
